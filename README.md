@@ -219,9 +219,5 @@ Open `http://localhost:8000`, or `http://localhost:3000` when running in AI Stud
 - **Original IP:** OrangeBite uses original names, logos, color codes, and assets. It does not reproduce proprietary logos or private source code.
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saravanavel07&theme=orange&hide_border=true&border_radius=12" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=gradient&customColorList=11,12,20,24&animation=twinkling" alt="Animated OrangeBite footer" />
 </p>
